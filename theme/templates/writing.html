@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Writing | {{ SITENAME }}{% endblock %}
+
+{% block content %}
+  <header>
+    <p class="eyebrow"><a href="{{ SITEURL }}/">{{ SITENAME }}</a></p>
+    <h1>Writing</h1>
+  </header>
+
+  {% for language, label in [("en", "English"), ("ja", "Japanese")] %}
+    {% set posts = articles | selectattr("lang", "equalto", language) | list %}
+    {% if posts %}
+      <section class="post-group">
+        <h2>{{ label }}</h2>
+        <ul class="post-list">
+          {% for article in posts %}
+            <li>
+              <a href="{{ SITEURL }}/{{ article.url }}">{{ article.title }}</a>
+              <time datetime="{{ article.date.isoformat() }}">{{ article.date.strftime("%d %B %Y") }}</time>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+  {% endfor %}
+{% endblock %}
