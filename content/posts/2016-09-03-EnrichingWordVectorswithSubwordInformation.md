@@ -1,7 +1,6 @@
 Title: Enriching Word Vectors with Subword Information
 Date: 2016-09-03
 Slug: EnrichingWordVectorswithSubwordInformation
-Language: ja
 Summary: 分散表現の論文紹介
 Mathjax: true
 

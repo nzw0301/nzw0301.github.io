@@ -1,7 +1,6 @@
 Title: sigmoid table used in word2vec and fasttext
 Date: 2017-07-12
 Slug: sigmoidtable
-Language: ja
 Mathjax: true
 
 ### はじめに

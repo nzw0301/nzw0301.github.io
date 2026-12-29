@@ -1,7 +1,6 @@
 Title: 変動金利の壁
 Date: 2025-12-03
 Slug: variable-interest-rate-wall
-Language: ja
 
 これは[壁 Advent Calendar 2025](https://adventar.org/calendars/11629)の記事です。数年前、[壁 Advent Calendar 2021](https://adventar.org/calendars/6248)の住宅購入の壁 [前編](https://feather-chip-cbf.notion.site/bf216a1bc0d04426a36561db1bd9cd3d)と[後編](https://feather-chip-cbf.notion.site/cb20757223004d5dbb2fc32130e28940)を4回ほど読み、注文住宅の施工業者に窓ガラスと断熱材の重要性を何度も熱弁され、QoL重視だと思って住宅ローンを組んで家を建てた。
 

@@ -1,7 +1,6 @@
 Title: CV of Failures (失敗の履歴書) について
 Date: 2024-09-21
 Slug: cv-of-failures
-Language: ja
 
 まずCVですが、日本でいう履歴書相当のものです。CVは、curriculum vitaeの略語で、その意味は国等によって少し異なります。
 [Cambridge dictionary](https://dictionary.cambridge.org/dictionary/english/curriculum-vitae)の定義（なので """英語""" では）

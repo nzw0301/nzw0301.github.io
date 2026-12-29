@@ -3,7 +3,6 @@ Date: 2022-04-28
 Slug: finding-job-2022
 Url: 2022/04/finding-job/
 Save_as: 2022/04/finding-job/index.html
-Language: ja
 
 どなたかの参考になれば幸いです。
 

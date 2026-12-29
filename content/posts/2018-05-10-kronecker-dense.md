@@ -1,7 +1,6 @@
 Title: Kronecker積によるパラメータ削減
 Date: 2018-05-10
 Slug: kronecker-dense
-Language: ja
 Summary: 雑記
 Mathjax: true
 

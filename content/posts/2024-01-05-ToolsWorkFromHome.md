@@ -1,7 +1,6 @@
 Title: 在宅環境 (2024)
 Date: 2024-01-05
 Slug: ToolsWorkFromHome
-Language: ja
 Mathjax: true
 
 機材周りについて話すことがあったので、現状について[3年前の同様の記事](/2020/10/ToolsForWorkFromHome/)と似たようなことを書こうと思います。本記事のリンクはすべてアフィリエイトではありません。

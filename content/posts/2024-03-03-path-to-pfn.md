@@ -1,7 +1,6 @@
 Title: Path to PFN
 Date: 2024-03-03
 Slug: path-to-pfn
-Language: ja
 
 ここに書いてある内容はすべて入社前に私が知り得た内容です。
 

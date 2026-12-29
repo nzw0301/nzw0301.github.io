@@ -1,7 +1,6 @@
 Title: Negative Samplingの配列の作り方
 Date: 2017-07-15
 Slug: negativeTable
-Language: ja
 Mathjax: true
 
 ### はじめに

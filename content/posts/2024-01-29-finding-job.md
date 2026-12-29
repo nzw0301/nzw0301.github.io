@@ -3,7 +3,6 @@ Date: 2024-01-29
 Slug: finding-job-2024
 Url: 2024/01/finding-job/
 Save_as: 2024/01/finding-job/index.html
-Language: ja
 
 本題と関係ないSirSLowのエピソードです。
 

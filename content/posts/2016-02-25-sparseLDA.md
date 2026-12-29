@@ -1,7 +1,6 @@
 Title: SparseLDAの導出
 Date: 2016-02-25
 Slug: sparseLDA
-Language: ja
 Mathjax: true
 
 ### はじめに

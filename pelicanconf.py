@@ -54,5 +54,8 @@ MARKDOWN = {
 }
 
 PROFILE_PARAGRAPHS = [
-    "Kento Nozawa is an engineer at Preferred Networks, Inc., seconded to Noetra Inc. At Preferred Networks, he works on post-training LLMs.",
+    "Kento Nozawa is an engineer at Preferred Networks, Inc., seconded to Noetra Inc. At Preferred Networks, he works on post-training in-house large language models, including models for speech recognition, machine translation, and general-purpose assistance.",
 ]
+
+FILENAME_METADATA = r"(?P<date>\d{4}-\d{2}-\d{2})-(?P<slug>.+)"
+DEFAULT_METADATA = {"language": "ja"}

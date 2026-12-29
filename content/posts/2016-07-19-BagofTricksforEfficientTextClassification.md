@@ -1,7 +1,6 @@
 Title: Bag of Tricks for Efficient Text Classification
 Date: 2016-07-19
 Slug: BagofTricksforEfficientTextClassification
-Language: ja
 Mathjax: true
 
 ## メタデータなど

@@ -1,7 +1,6 @@
 Title: Understanding Negative Samples in Instance Discriminative Self-supervised Representation Learning の概要
 Date: 2021-10-06
 Slug: understanding
-Language: ja
 Mathjax: true
 
 Self-supervised contrastive representation learningというのが2018年から流行っている表現学習の手法です。

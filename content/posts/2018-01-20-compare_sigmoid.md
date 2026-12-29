@@ -1,7 +1,6 @@
 Title: Sigmoid関数の速度比較
 Date: 2018-01-20
 Slug: compare_sigmoid
-Language: ja
 Mathjax: true
 
 ### 背景

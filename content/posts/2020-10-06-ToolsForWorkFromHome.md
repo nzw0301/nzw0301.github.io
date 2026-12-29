@@ -1,7 +1,6 @@
 Title: 在宅環境のもろもろ
 Date: 2020-10-06
 Slug: ToolsForWorkFromHome
-Language: ja
 Mathjax: true
 
 [友達の投稿](http://blog.dakko.site/2020-07-25/real-dev-env/)のマネです。
