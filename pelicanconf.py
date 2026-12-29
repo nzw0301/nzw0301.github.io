@@ -52,3 +52,7 @@ MARKDOWN = {
     },
     "output_format": "html5",
 }
+
+PROFILE_PARAGRAPHS = [
+    "Kento Nozawa is an engineer at Preferred Networks, Inc., seconded to Noetra Inc. At Preferred Networks, he works on post-training LLMs.",
+]

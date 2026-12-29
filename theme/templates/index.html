@@ -7,8 +7,9 @@
   </header>
 
   <section class="bio">
-    <p>Kento Nozawa is an engineer at Preferred Networks, Inc., seconded to Noetra Inc. At Preferred Networks, he works on post-training in-house large language models, including models for speech recognition, machine translation, and general-purpose assistance.</p>
-    <p>He completed his Ph.D. at The University of Tokyo under the supervision of Dr Issei Sato. His research focused on self-supervised representation learning, particularly contrastive representation learning.</p>
+    {% for paragraph in PROFILE_PARAGRAPHS %}
+    <p>{{ paragraph }}</p>
+    {% endfor %}
   </section>
 
   <nav class="links" aria-label="Profile links">
