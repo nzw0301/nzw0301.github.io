@@ -4,18 +4,10 @@
 
 {% block content %}
   <header>
-    <h1>{{ page.title }}</h1>
-    <p class="role">Engineer</p>
+    <p class="eyebrow"><a href="{{ SITEURL }}/">{{ SITENAME }}</a></p>
+    <h1 class="page-title">{{ page.title }}</h1>
   </header>
-
-  <section class="bio">
+  <section class="article-body">
     {{ page.content }}
   </section>
-
-  <nav class="links" aria-label="Profile links">
-    <a href="{{ CV_URL }}">CV</a>
-    <a href="{{ GOOGLE_SCHOLAR_URL }}">Google Scholar</a>
-    <a href="{{ GITHUB_URL }}">GitHub</a>
-    <a href="{{ SITEURL }}/writing/">Writing</a>
-  </nav>
 {% endblock %}

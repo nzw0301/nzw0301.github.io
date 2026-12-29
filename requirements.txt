@@ -1,1 +1,2 @@
 pelican[markdown]>=4.9,<5.0
+pymdown-extensions>=10.0

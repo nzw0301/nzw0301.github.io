@@ -5,13 +5,13 @@ SITEURL = ""
 PATH = "content"
 THEME = "theme"
 TIMEZONE = "Asia/Tokyo"
-DEFAULT_LANG = "en"
+DEFAULT_LANG = "ja"
 
 # A professional profile with a small writing archive.
 ARTICLE_PATHS = ["posts"]
 PAGE_PATHS = ["pages"]
-DIRECT_TEMPLATES = ["writing"]
-WRITING_SAVE_AS = "writing/index.html"
+DIRECT_TEMPLATES = ["blog"]
+BLOG_SAVE_AS = "blog/index.html"
 ARTICLE_URL = "{date:%Y}/{date:%m}/{slug}/"
 ARTICLE_SAVE_AS = "{date:%Y}/{date:%m}/{slug}/index.html"
 DEFAULT_CATEGORY = "Writing"
@@ -35,9 +35,20 @@ DEFAULT_PAGINATION = False
 RELATIVE_URLS = True
 
 # The single profile page is the site root.
-PAGE_URL = ""
-PAGE_SAVE_AS = "index.html"
+PAGE_URL = "{slug}/"
+PAGE_SAVE_AS = "{slug}/index.html"
 
 # Render the profile directly as the index page.
-DIRECT_TEMPLATES = ["index", "writing"]
+DIRECT_TEMPLATES = ["index", "blog"]
 INDEX_SAVE_AS = "index.html"
+STATIC_PATHS = ["assets", "notes"]
+
+MARKDOWN = {
+    "extension_configs": {
+        "markdown.extensions.codehilite": {"css_class": "highlight"},
+        "markdown.extensions.extra": {},
+        "markdown.extensions.meta": {},
+        "pymdownx.arithmatex": {"generic": True},
+    },
+    "output_format": "html5",
+}

@@ -1,15 +1,15 @@
 {% extends "base.html" %}
 
-{% block title %}Writing | {{ SITENAME }}{% endblock %}
+{% block title %}Blog | {{ SITENAME }}{% endblock %}
 
 {% block content %}
   <header>
     <p class="eyebrow"><a href="{{ SITEURL }}/">{{ SITENAME }}</a></p>
-    <h1>Writing</h1>
+    <h1 class="page-title">Blog</h1>
   </header>
 
   {% for language, label in [("en", "English"), ("ja", "Japanese")] %}
-    {% set posts = articles | selectattr("lang", "equalto", language) | list %}
+    {% set posts = articles | selectattr("language", "equalto", language) | list %}
     {% if posts %}
       <section class="post-group">
         <h2>{{ label }}</h2>

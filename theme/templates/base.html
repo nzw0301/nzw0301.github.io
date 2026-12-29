@@ -6,10 +6,30 @@
   <meta name="description" content="Kento Nozawa — engineer working on large language models.">
   <title>{% block title %}{{ SITENAME }}{% endblock %}</title>
   <link rel="stylesheet" href="{{ SITEURL }}/theme/css/style.css">
+<script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)']], displayMath: [['\\[', '\\]']] },
+      options: { processHtmlClass: 'arithmatex' }
+    };
+  </script>
+  <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
 <body>
   <main class="profile">
     {% block content %}{% endblock %}
   </main>
+<script id="local-preview-reload">
+    if (location.hostname === 'localhost' || location.hostname === '127.0.0.1') {
+      let current = null;
+      setInterval(async () => {
+        try {
+          const response = await fetch(location.href, { cache: 'no-store' });
+          const text = await response.text();
+          if (current !== null && text !== current) location.reload();
+          current = text;
+        } catch (_) {}
+      }, 1000);
+    }
+  </script>
 </body>
 </html>
