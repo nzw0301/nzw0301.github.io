@@ -24,7 +24,7 @@ body {
 .profile {
   width: min(680px, calc(100% - 40px));
   margin: 0 auto;
-  padding: 12vh 0 64px;
+  padding: 7vh 0 64px;
 }
 
 h1 {
@@ -129,6 +129,10 @@ a:focus-visible {
 }
 
 @media (max-width: 560px) {
+  .profile {
+    padding-top: 40px;
+  }
+
   .post-list li {
     display: block;
   }
